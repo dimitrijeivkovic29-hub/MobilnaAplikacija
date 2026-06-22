@@ -1,0 +1,10 @@
+## Copy to local.properties (gitignored) and adjust paths.
+
+# Android SDK (Android Studio usually creates this automatically)
+# sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+
+# API URL for physical device testing
+# API_BASE_URL=http://192.168.1.100:8080/
+
+# Gradle JDK — required if org.gradle.java.home in gradle.properties is wrong for your PC
+# org.gradle.java.home=C\:\\Program Files\\Java\\jdk-17
